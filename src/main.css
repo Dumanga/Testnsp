@@ -1,0 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: linear-gradient(to bottom, #FFD700, #FFA500);
+  background-color: #FFA500;
+  background-size: 100% calc(var(--w) * 150 / 450);
+  background-repeat: no-repeat;
+  overflow-x: hidden;
+}
+
+:root {
+  /* scale factor */
+  --s: calc(var(--w) / 450px);
+  /* screen height */
+  --h: calc(100vh - calc(100vh - 100%));
+}
+
+/* container on mobile screens */
+@media (max-width: 450px) {
+  :root {
+    /* container width */
+    --w: calc(100vw - 30px);
+  }
+}
+
+/* container on wider screens */
+@media (min-width: 450px) {
+  :root {
+    /* container width */
+    --w: 450px;
+  }
+}
